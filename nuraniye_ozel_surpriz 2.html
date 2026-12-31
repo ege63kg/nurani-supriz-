@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nurani'm ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:linear-gradient(145deg,#2a101d,#6d233d);font-family:Georgia,serif;color:#fff;text-align:center}
+.card{width:min(100%,440px);padding:34px 25px;border:1px solid #ffffff40;border-radius:26px;background:#ffffff12;box-shadow:0 18px 60px #0005}
+.heart{font-size:48px;color:#ff9db8;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.13)}}
+h1{font-size:30px;margin:14px 0}p{font-size:18px;line-height:1.65}
+button{border:0;border-radius:30px;padding:14px 22px;margin:10px 5px;background:#ffd5e1;color:#612039;font-size:16px;font-weight:bold;cursor:pointer}
+.small{font-size:14px;opacity:.8}.hidden{display:none}.letter{text-align:left;font-size:16px}
+</style>
+</head>
+<body><main class="card">
+<section id="one"><div class="heart">♥</div><h1>Nurani'm ❤️</h1><p>Bu küçük sürpriz sadece sana özel...<br>Hazır mısın sevgilim?</p><button onclick="show('two')">Sürprizi aç 💌</button></section>
+<section id="two" class="hidden"><div class="heart">♥</div><h1>Beni seviyor musun?</h1><button onclick="show('three')">Evet, hem de çok! ❤️</button><button onclick="show('three')">Sana bir şey söyleyeceğim... 💌</button></section>
+<section id="three" class="hidden"><div class="heart">♥</div><h1>Nurani'm, bir tanem... ❤️</h1><div class="letter">
+<p>Bazen insan hayatında öyle biriyle karşılaşır ki onun geleceğini, hayatının bu kadar güzel bir parçası olacağını hiç tahmin etmez. Ben de seni tanıdığımda bir gün sana bu kadar bağlanacağımı, sesini duymadan günümü tamamlayamayacağımı, bir gülüşünle bütün dünyamın güzelleşeceğini bilmiyordum.</p>
+<p>Sen benim için sadece sevdiğim biri değilsin. Sen günümün en güzel anı, aklıma geldiğinde yüzümde oluşan tebessüm, geleceğe dair kurduğum hayallerin en güzel parçasısın.</p>
+<p>Belki her zaman mükemmel olamayacağım. Bazen seni üzeceğim, bazen istemeden kıracağım. Ama bilmeni istediğim bir şey var: Sana olan sevgim, yaşadığımız küçük tartışmalardan çok daha büyük.</p>
+<p>Ben seninle sadece güzel günleri değil, zor günleri de paylaşmak istiyorum. Birlikte gülmek, birlikte ağlamak, bazen hiçbir şey yapmadan yan yana oturmak, yıllar geçse bile birbirimize ilk günkü gibi bakmak istiyorum.</p>
+<p>Bir gün geriye dönüp baktığımızda “İyi ki birbirimizi bulmuşuz.” diyebilmek istiyorum.</p>
+<p>Sana verebileceğim en büyük söz, her şeyin kusursuz olacağı değil; ne yaşarsak yaşayalım sevgimizi korumak için çabalayacağımdır.</p>
+<p>İyi ki karşıma çıktın Nurani'm. İyi ki hayatımdasın. Seni kelimelerin anlatabileceğinden çok daha fazla seviyorum.</p>
+<p><b>Sonsuzluğa kadar, senin Ege'n. ❤️</b></p>
+<p><b>Mutlu yıllar sevgilim! 2027'de ve sonraki nice yıllarda elini tutmak istiyorum. ❤️</b></p>
+</div></section>
+</main><script>function show(id){['one','two','three'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id))}</script></body></html>
